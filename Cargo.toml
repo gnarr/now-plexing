@@ -29,7 +29,7 @@ features = ["fluent-system", "desktop-requester"]
 
 [dependencies.libcosmic]
 git = "https://github.com/pop-os/libcosmic.git"
-rev = "1f8d8786940cc6db59d412153c5a03f69a20375c"
+rev = "42362d98aa8d5bcc6defec0d60de20d667234e7b"
 # See https://github.com/pop-os/libcosmic/blob/master/Cargo.toml for available features.
 features = [
     # Applet support
